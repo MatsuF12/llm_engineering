@@ -1,0 +1,15 @@
+{
+  "exclude": [
+    "**/node_modules",
+    "**/.venv",
+    "**/dist",
+    "**/build",
+    "**/__pycache__",
+    "**/.git",
+    "**/.ipynb_checkpoints",
+    "**/data",
+    "**/datasets",
+    "**/outputs"
+  ],
+  "useLibraryCodeForTypes": false
+}
